@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<title>EAGAL SPORTS TRAINING CENTER</title>
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;
+n=f.fbq=function(){
+n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)
+};
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1651843989680040');
+fbq('track','PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1651843989680040&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL -->
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+font-family:Arial,Helvetica,sans-serif;
+color:white;
+background:
+radial-gradient(circle at 50% 10%,#123b65 0%,transparent 40%),
+radial-gradient(circle at 10% 90%,#172c53 0%,transparent 35%),
+#050914;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:22px 14px;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+background-size:35px 35px;
+pointer-events:none;
+}
+
+.container{
+position:relative;
+width:100%;
+max-width:440px;
+padding:32px 22px 25px;
+text-align:center;
+border-radius:25px;
+border:1px solid rgba(50,190,255,.5);
+background:linear-gradient(145deg,#14243b,#080f1e 65%);
+box-shadow:
+0 0 35px rgba(0,160,255,.15),
+0 20px 60px rgba(0,0,0,.55),
+inset 0 1px 1px rgba(255,255,255,.1);
+overflow:hidden;
+}
+
+.container:before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:70%;
+height:2px;
+background:linear-gradient(90deg,transparent,#37dfff,transparent);
+animation:shine 4s linear infinite;
+}
+
+@keyframes shine{
+to{left:130%;}
+}
+
+.top-label{
+display:inline-block;
+padding:9px 19px;
+border:1px solid #2b9fd1;
+border-radius:30px;
+background:#102c45;
+color:#62dbff;
+font-size:11px;
+font-weight:900;
+letter-spacing:2px;
+box-shadow:0 0 15px #008dcc35;
+margin-bottom:22px;
+}
+
+h1{
+font-size:clamp(26px,7vw,34px);
+font-weight:1000;
+line-height:1.22;
+letter-spacing:1px;
+background:linear-gradient(180deg,#fff8c7,#ffd34e 55%,#c58b12);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+text-shadow:0 5px 20px rgba(255,190,0,.12);
+}
+
+.subtitle{
+margin-top:10px;
+color:#a9c7e5;
+font-size:12px;
+letter-spacing:3px;
+font-weight:bold;
+}
+
+.image-frame{
+position:relative;
+width:170px;
+height:170px;
+margin:28px auto 22px;
+padding:5px;
+border-radius:50%;
+background:linear-gradient(135deg,#00e5ff,#ffd34e,#008cff);
+box-shadow:0 0 25px #00bfff55,0 0 55px #008cff22;
+}
+
+.profile{
+width:100%;
+height:100%;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #081323;
+display:block;
+}
+
+.live-tag{
+position:absolute;
+bottom:4px;
+left:50%;
+transform:translateX(-50%);
+background:#00d9a3;
+color:#001a18;
+font-size:10px;
+font-weight:1000;
+padding:6px 15px;
+border-radius:20px;
+white-space:nowrap;
+box-shadow:0 0 15px #00d9a377;
+}
+
+.accuracy{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:12px 22px;
+border-radius:12px;
+background:linear-gradient(135deg,#263d5c,#17263d);
+border:1px solid #526c8c;
+box-shadow:0 7px 20px #0005;
+font-size:14px;
+font-weight:900;
+letter-spacing:1px;
+margin-bottom:20px;
+}
+
+.accuracy span{
+color:#ffd34e;
+font-size:17px;
+}
+
+.description{
+color:#c5d7eb;
+font-size:14px;
+line-height:1.8;
+margin-bottom:22px;
+}
+
+.features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:11px;
+margin-bottom:24px;
+}
+
+.feature{
+padding:14px 7px;
+border:1px solid #263e5c;
+border-radius:12px;
+background:rgba(255,255,255,.035);
+}
+
+.feature .emoji{
+font-size:22px;
+display:block;
+margin-bottom:7px;
+}
+
+.feature strong{
+font-size:11px;
+letter-spacing:.5px;
+color:#dcecff;
+}
+
+.telegram-btn{
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:11px;
+width:100%;
+padding:18px 10px;
+border-radius:13px;
+text-decoration:none;
+font-size:14px;
+font-weight:1000;
+letter-spacing:.5px;
+color:#041522;
+background:linear-gradient(135deg,#64eaff,#00a9ee);
+box-shadow:0 7px 25px #00bfff44;
+transition:.25s;
+}
+
+.telegram-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 30px #00bfff77;
+background:linear-gradient(135deg,#a1f5ff,#19c5ff);
+}
+
+.telegram-btn svg{
+width:25px;
+height:25px;
+fill:#041522;
+flex-shrink:0;
+}
+
+.join-note{
+font-size:11px;
+color:#8fa9c5;
+margin-top:12px;
+}
+
+.bottom-text{
+margin-top:25px;
+padding-top:20px;
+border-top:1px solid #263b55;
+font-size:13px;
+line-height:2;
+font-weight:bold;
+color:#e5edf9;
+}
+
+.bottom-text span{
+color:#ffd34e;
+}
+
+.ads-credit{
+display:inline-block;
+margin-top:18px;
+padding:10px 22px;
+border-radius:30px;
+border:1px solid #d5aa36;
+color:#ffdb70;
+font-size:11px;
+font-weight:bold;
+text-decoration:none;
+background:#d5aa3610;
+transition:.2s;
+}
+
+.ads-credit:hover{
+background:#ffd34e;
+color:#101827;
+}
+
+.copyright{
+margin-top:18px;
+font-size:10px;
+color:#6e829b;
+letter-spacing:1px;
+}
+
+@media(max-width:360px){
+.container{padding:25px 15px;}
+.image-frame{width:145px;height:145px;}
+.telegram-btn{font-size:12px;}
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+<div class="top-label">
+★ OFFICIAL SPORTS CHANNEL ★
+</div>
+
+<h1>EAGAL SPORTS<br>TRAINING CENTER</h1>
+
+<div class="subtitle">
+SPORTS • ANALYSIS • UPDATES
+</div>
+
+<div class="image-frame">
+<img
+class="profile"
+src="https://github.com/mbbsloverr87/eagal/blob/main/egle%20pg.jpg?raw=true"
+alt="EAGAL SPORTS TRAINING CENTER"
+fetchpriority="high"
+>
+<div class="live-tag">● OFFICIAL CHANNEL</div>
+</div>
+
+<div class="accuracy">
+<span>★</span> TOP ACCURACY
+</div>
+
+<p class="description">
+Welcome To EAGAL SPORTS TRAINING CENTER!
+<br>
+Join Our Telegram Channel For Daily Updates.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<span class="emoji">🏏</span>
+<strong>SPORTS UPDATES</strong>
+</div>
+
+<div class="feature">
+<span class="emoji">📊</span>
+<strong>MATCH ANALYSIS</strong>
+</div>
+
+<div class="feature">
+<span class="emoji">⚡</span>
+<strong>DAILY UPDATES</strong>
+</div>
+
+<div class="feature">
+<span class="emoji">🌟</span>
+<strong>JOIN OUR COMMUNITY</strong>
+</div>
+
+</div>
+
+<a
+class="telegram-btn"
+href="https://t.me/+2S6pEtCkTYMxYzJl"
+target="_blank"
+rel="noopener noreferrer"
+onclick="if(typeof fbq==='function')fbq('track','Lead');"
+>
+
+<svg viewBox="0 0 24 24">
+<path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.2-1.9 8.96c-.14.64-.52.8-1.05.5l-2.9-2.14-1.4 1.35c-.16.16-.3.3-.62.3l.21-2.96 5.4-4.88c.24-.21-.05-.33-.37-.12l-6.68 4.2-2.88-.9c-.63-.2-.64-.63.13-.93l11.27-4.35c.52-.19.98.12.81.97z"/>
+</svg>
+
+JOIN EAGAL TELEGRAM CHANNEL
+
+</a>
+
+<div class="join-note">
+👇 CLICK ABOVE TO JOIN OUR TELEGRAM CHANNEL 👇
+</div>
+
+<div class="bottom-text">
+👑 EAGAL SPORTS TRAINING CENTER
+<br>
+<span>YOUR SPORTS COMMUNITY</span>
+<br>
+DAILY UPDATES
+</div>
+
+<footer>
+<a
+class="ads-credit"
+href="https://t.me/mbbslover87"
+target="_blank"
+rel="noopener noreferrer"
+>
+ADS BY - @mbbslover87
+</a>
+
+<div class="copyright">
+© 2026 EAGAL SPORTS TRAINING CENTER
+</div>
+</footer>
+
+</main>
+
+</body>
+</html>
